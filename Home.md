@@ -1,6 +1,6 @@
-Welcome to the Bugman wiki!
+# Welcome to the Bugman wiki!
 
-Gamified Bug Reporting/Fixing
+## Gamified Bug Reporting/Fixing
 
 A way to gamify and make bug fixing & reporting interesting.
 
